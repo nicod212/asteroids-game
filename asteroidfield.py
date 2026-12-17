@@ -3,7 +3,14 @@ from collections.abc import Callable
 
 import pygame
 from asteroid import Asteroid
-from constants import *
+from constants import (
+    ASTEROID_MAX_RADIUS,
+    ASTEROID_MIN_RADIUS,
+    ASTEROID_KINDS,
+    ASTEROID_SPAWN_RATE_SECONDS,
+    SCREEN_WIDTH,
+    SCREEN_HEIGHT,
+)
 
 Edge = tuple[pygame.Vector2, Callable[[float], pygame.Vector2]]
 
