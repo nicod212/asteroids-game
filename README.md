@@ -75,11 +75,15 @@ The game ends when the spaceship collides with an asteroid.
 
 ```text
 asteroids-game/
+├── docs/
+│   └── gameplay.gif
+├── uv.lock
 ├── main.py           # Main game loop
 ├── player.py         # Player movement and shooting
 ├── asteroid.py       # Asteroid behavior and splitting
 ├── asteroidfield.py  # Asteroid spawning
-├── circleshape.py    # Base class and collision detection
+├── circleshape.py    # Base class and collision 
+detection
 ├── shot.py           # Projectile behavior
 ├── constants.py      # Game configuration
 ├── logger.py         # Game state and event logging
